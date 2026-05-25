@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en" class=""><head><script>window.livecodes = window.livecodes || {};</script><title>DeepAI Code Snippet</title><meta name="title" content="DeepAI Code Snippet"><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><link rel="stylesheet" href="./style.css"><script src="https://cdn.jsdelivr.net/npm/es-module-shims@1.10.0/dist/es-module-shims.js" async=""></script><script type="importmap">{
+  "imports": {}
+}</script></head><body>
+
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landmark Junior School | Seeta &amp; Entebbe, Uganda</title>
+    <style>
+        /* --- CSS Variables & Reset --- */
+        :root {
+            /* Using Navy Blue to contrast with the Light Blue uniforms in the photo */
+            --primary-color: #003366; 
+            --secondary-color: #f1c40f; /* Gold/Yellow */
+            --accent-color: #e67e22; /* Orange tone to match the building walls in your photo */
+            --text-dark: #1e293b;
+            --text-light: #475569;
+            --bg-light: #f8fafc;
+            --white: #ffffff;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --radius: 12px;
+            --container-width: 1200px;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: var(--bg-light);
+        }
+
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; }
+        img { max-width: 100%; display: block; border-radius: var(--radius); }
+
+        /* --- Utility Classes --- */
+        .container {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: center;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-primary {
+            background-color: var(--secondary-color);
+            color: var(--primary-color);
+            border: 2px solid var(--secondary-color);
+        }
+
+        .btn-primary:hover {
+            background-color: transparent;
+            color: var(--white);
+            border-color: var(--white);
+        }
+
+        .btn-outline {
+            border: 2px solid var(--white);
+            color: var(--white);
+            background: transparent;
+        }
+
+        .btn-outline:hover {
+            background-color: var(--white);
+            color: var(--primary-color);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .section-title p {
+            color: var(--text-light);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        section { padding: 5rem 0; }
+
+        /* --- Header & Navigation --- */
+        header {
+            background-color: var(--white);
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--primary-color);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo span { color: var(--secondary-color); }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            font-weight: 600;
+            color: var(--text-dark);
+            transition: var(--transition);
+            font-size: 0.95rem;
+        }
+
+        .nav-links a:hover { color: var(--accent-color); }
+
+        .mobile-menu-btn {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            background: none;
+            border: none;
+            color: var(--primary-color);
+        }
+
+        /* --- Hero Section (Using Image 1) --- */
+        .hero {
+            /* Using the first image provided: Students jumping, construction in back */
+            background: linear-gradient(rgba(0, 51, 102, 0.7), rgba(0, 51, 102, 0.6)), 
+                        url('https://z-cdn-media.chatglm.cn/files/e72bb31d-b8a4-4f97-a288-a76f9ceec5c6.jpg?auth_key=1879398323-a698c221ade947359e23b4f9cdcd2540-0-a3ad961300d4c8b25c858bb2a9a3d047') no-repeat center center/cover;
+            height: 90vh;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            color: var(--white);
+            padding: 0;
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .hero-content p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        /* --- About Section (Using Image 2) --- */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-text h3 {
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .about-text p {
+            margin-bottom: 1.5rem;
+            color: var(--text-light);
+            font-size: 1.05rem;
+        }
+
+        .highlight-badge {
+            background-color: #e0f2fe;
+            color: #0369a1;
+            padding: 5px 12px;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            display: inline-block;
+            margin-bottom: 1rem;
+        }
+
+        .about-image {
+            position: relative;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: auto;
+            box-shadow: var(--shadow);
+            border: 4px solid var(--white);
+        }
+
+        /* --- Campuses Section --- */
+        .campuses { background-color: var(--white); }
+        
+        .campus-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .campus-card {
+            background: var(--bg-light);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border: 1px solid #e2e8f0;
+        }
+
+        .campus-card:hover { transform: translateY(-5px); }
+
+        .campus-header {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 1.5rem;
+        }
+
+        .campus-body { padding: 2rem; }
+        .campus-body ul { margin-top: 1rem; }
+        .campus-body li { margin-bottom: 0.8rem; display: flex; gap: 10px; align-items: flex-start; }
+        
+        /* --- Academics --- */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature-item {
+            text-align: center;
+            padding: 2rem;
+            background: var(--white);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            border-top: 4px solid var(--accent-color);
+        }
+
+        .feature-item h3 { color: var(--primary-color); margin: 1rem 0 0.5rem; }
+        .feature-icon { font-size: 3rem; margin-bottom: 0.5rem; }
+
+        /* --- Contact --- */
+        .contact-wrapper {
+            background: var(--white);
+            padding: 3rem;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .contact-info h4 { color: var(--primary-color); margin-bottom: 1rem; font-size: 1.2rem; }
+
+        /* --- Footer --- */
+        footer {
+            background-color: #0f172a;
+            color: #94a3b8;
+            padding: 4rem 0 2rem;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        .footer-col h4 { color: var(--white); margin-bottom: 1.5rem; }
+        .footer-col a:hover { color: var(--secondary-color); }
+        .copyright { text-align: center; border-top: 1px solid #1e293b; padding-top: 2rem; font-size: 0.9rem; }
+
+        /* --- Mobile Responsive --- */
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 2.2rem; }
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background: var(--white);
+                padding: 1rem;
+                box-shadow: var(--shadow);
+            }
+            .nav-links.active { display: flex; }
+            .mobile-menu-btn { display: block; }
+            .about-grid { grid-template-columns: 1fr; }
+            .hero-buttons { flex-direction: column; }
+        }
+    </style>
+
+
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--primary-color);">
+                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                    </svg>
+                    Landmark <span>Primary School</span>
+                </div>
+                
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">Our School</a></li>
+                    <li><a href="#campuses">Seeta &amp; Entebbe</a></li>
+                    <li><a href="#academics">Academics</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+
+                <button class="mobile-menu-btn" onclick="toggleMenu()" aria-label="Toggle Menu">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section: Features the jumping students and new construction -->
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <h1>Nurturing Young Minds in Uganda</h1>
+                <p>Welcome to Landmark Junior School. A vibrant, growing community where academic excellence meets character development.</p>
+                <div class="hero-buttons">
+                    <a href="#about" class="btn btn-primary">Discover Our School</a>
+                    <a href="#contact" class="btn btn-outline">Admissions</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section: Features the uniformed students and playground -->
+        <section id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image">
+                        <!-- Image 2: Uniforms and Playground -->
+                        <img src="https://z-cdn-media.chatglm.cn/files/7cae2381-1aff-49e5-a927-18fb79ed87de.jpg?auth_key=1879398323-20407958b6ed46e48147b7e056297171-0-c85775dd3147cee0e333e799c6d5d9f3" alt="Landmark Students in Uniform">
+                    </div>
+                    <div class="about-text">
+                        <span class="highlight-badge">Seeta &amp; Entebbe Campuses</span>
+                        <h3>A Foundation for Excellence</h3>
+                        <p>At Landmark Junior School, we pride ourselves on a disciplined yet joyful learning environment. Our students, easily recognized by their smart light blue shirts and checkered uniforms, are the heart of our community.</p>
+                        <p>We are currently expanding our facilities to provide even better learning environments, including modern classrooms and colorful, safe playground equipment that encourages active play and social interaction.</p>
+                        <ul style="margin-top: 1rem; display: flex; flex-direction: column; gap: 10px;">
+                            <li style="display:flex; align-items:center; gap:10px;">
+                                <span style="color:var(--secondary-color); font-size:1.2rem;">✓</span> 
+                                <strong>Ugandan Curriculum (NCDC)</strong>
+                            </li>
+                            <li style="display:flex; align-items:center; gap:10px;">
+                                <span style="color:var(--secondary-color); font-size:1.2rem;">✓</span> 
+                                <strong>Focus on PLE Excellence</strong>
+                            </li>
+                            <li style="display:flex; align-items:center; gap:10px;">
+                                <span style="color:var(--secondary-color); font-size:1.2rem;">✓</span> 
+                                <strong>Moral &amp; Spiritual Growth</strong>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Campuses -->
+        <section id="campuses" class="campuses">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Our Two Campuses</h2>
+                    <p>Conveniently located to serve families across the region.</p>
+                </div>
+                <div class="campus-grid">
+                    <article class="campus-card">
+                        <div class="campus-header">
+                            <h3>Seeta Campus</h3>
+                        </div>
+                        <div class="campus-body">
+                            <p>Located in the heart of Seeta, Mukono. This campus features our expanding facilities with new multi-story classrooms and spacious play areas.</p>
+                            <ul>
+                                <li>📍 Along Seeta Road</li>
+                                <li>🎒 Nursery to P.7</li>
+                                <li>🏗️ Ongoing Development</li>
+                            </ul>
+                        </div>
+                    </article>
+                    <article class="campus-card">
+                        <div class="campus-header">
+                            <h3>Entebbe Campus</h3>
+                        </div>
+                        <div class="campus-body">
+                            <p>Our serene lakeside campus in Entebbe offers a conducive environment for learning, characterized by orderliness and a close-knit community feel.</p>
+                            <ul>
+                                <li>📍 Near Entebbe Town</li>
+                                <li>🎒 Nursery to P.7</li>
+                                <li>🌳 Green Environment</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Academics & Features -->
+        <section id="academics">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Why Landmark?</h2>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon">📚</div>
+                        <h3>Academic Rigor</h3>
+                        <p>Thorough preparation for Primary Leaving Examinations (PLE) with a track record of success.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🎨</div>
+                        <h3>Co-Curricular</h3>
+                        <p>Sports, music, dance, and drama to ensure holistic child development.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🏗️</div>
+                        <h3>Modern Facilities</h3>
+                        <p>Investing in new infrastructure, colorful classrooms, and safe playgrounds.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">🤝</div>
+                        <h3>Community</h3>
+                        <p>A supportive environment where teachers, parents, and students work together.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" style="background-color: #eef2f6;">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <div class="section-title">
+                        <h2>Join Us</h2>
+                        <p>Admissions are open. Visit us at either campus.</p>
+                    </div>
+                    <div class="contact-grid">
+                        <div class="contact-info">
+                            <h4>📍 Seeta Campus</h4>
+                            <p>Seeta, Mukono District<br>Uganda</p>
+                            <p style="margin-top: 10px;"><strong>Phone:</strong> +256 (Example)</p>
+                        </div>
+                        <div class="contact-info">
+                            <h4>📍 Entebbe Campus</h4>
+                            <p>Entebbe Municipality<br>Uganda</p>
+                            <p style="margin-top: 10px;"><strong>Phone:</strong> +256 (Example)</p>
+                        </div>
+                        <div class="contact-info">
+                            <h4>📧 General Inquiries</h4>
+                            <p>info@landmarkjunior.ug</p>
+                            <p>admissions@landmarkjunior.ug</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Landmark Junior School</h4>
+                    <p>Empowering the next generation of Ugandans with knowledge, integrity, and excellence.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#academics">Academics</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Campuses</h4>
+                    <ul>
+                        <li><a href="#campuses">Seeta</a></li>
+                        <li><a href="#campuses">Entebbe</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                © 2023 Landmark Junior School Uganda. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+    </script>
+
+<script src="./script.js"></script></body></html>
